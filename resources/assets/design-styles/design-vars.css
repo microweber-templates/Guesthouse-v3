@@ -1,0 +1,57 @@
+/* =============================================================================
+   Guesthouse template - design tokens (design-vars layer).
+   Ported from the legacy Guesthouse (Big-derived) template palette:
+   sandy-orange primary (#f4a261) with a terracotta hover (#e76f51),
+   black top-header bar, Jost typography and pill-shaped buttons.
+
+   Loaded by Base's master.blade.php as <link id="mw-template-design-vars-child">:
+   AFTER Base's default design-vars.css (so this template's identity wins) and
+   BEFORE the saved colour scheme + live_edit.css (so user/Live-Edit edits win).
+   ============================================================================= */
+:root {
+    --mw-font-family-sans-serif: Jost, sans-serif;
+
+    --mw-background-color: #ffffff;
+    --mw-section-background-color: #ffffff;
+    --mw-primary-color: #f4a261;
+    --mw-secondary: #6c757d;
+    --mw-body-color: #212529;
+
+    --mw-link-color: #f4a261;
+    --mw-paragraph-color: #4a4a4a;
+    --mw-heading-color: #1d1b16;
+
+    --mw-header-background-color: #ffffff;
+    --mw-header-link-color: #1d1b16;
+    --mw-header-link-hover-color: #f4a261;
+
+    --mw-top-header-background-color: #000000;
+    --mw-top-header-primary-color: #f4a261;
+    --mw-top-header-link-color: #f4a261;
+
+    --mw-footer-background-color: #171513;
+    --mw-footer-text-color: #cbc3ba;
+    --mw-footer-link-color: #f4a261;
+    --mw-footer-primary-color: #ffffff;
+    --mw-footer-button-background-color: #f4a261;
+    --mw-footer-button-background-hover-color: #e76f51;
+
+    --mw-btn-border-radius: 33px;
+    --mw-btn-border-size: 2px;
+    --mw-btn-border-style: solid;
+    --mw-btn-padding-block: 14px;
+    --mw-btn-padding-inline: 30px;
+    --mw-btn-background-color: #f4a261;
+    --mw-btn-background-hover-color: #e76f51;
+    --mw-btn-text-color: #ffffff;
+    --mw-btn-text-hover-color: #ffffff;
+    --mw-btn-border-color: #f4a261;
+
+    --mw-btn-secondary-background-color: #e76f51;
+    --mw-btn-secondary-background-hover-color: #f4a261;
+    --mw-btn-secondary-border-color: #e76f51;
+
+    --mw-btn-outline-background-hover-color: #f4a261;
+    --mw-btn-outline-text-color: #f4a261;
+    --mw-btn-outline-border-color: #f4a261;
+}

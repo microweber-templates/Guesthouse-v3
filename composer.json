@@ -1,0 +1,25 @@
+{
+    "name": "microweber-template/guesthouse",
+    "description": "Guesthouse — a standalone child of the Base template.",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber Team",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "guesthouse",
+        "hotel",
+        "child",
+        "base"
+    ],
+    "extra": {
+        "preview_url": "https://guesthouse.sites.microweber.page/",
+        "target-dir": "Guesthouse"
+    },
+    "license": "MIT"
+}
